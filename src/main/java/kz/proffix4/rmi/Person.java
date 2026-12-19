@@ -2,8 +2,12 @@ package kz.proffix4.rmi;
 
 import java.io.Serializable;
 
-// Класс "Персона" с сериализацией для поддержки RMI
+/**
+ * Класс «Персона», реализующий Serializable для передачи объектов по сети через Java RMI.
+ */
 public class Person implements Serializable {
+
+    // Версия сериализации класса (рекомендуется указывать явно)
     private static final long serialVersionUID = 1L;
 
     private final String name;
@@ -24,7 +28,6 @@ public class Person implements Serializable {
 
     @Override
     public String toString() {
-        return String.format("%s (age=%s)", name, age);
+        return String.format("%s (age=%d)", name, age);
     }
-
 }
